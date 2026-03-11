@@ -1,15 +1,15 @@
-# 🛠 User Guide: VR & PC Multiplayer Shared Environment
+# User Guide: VR & PC Multiplayer Shared Environment
 
 This guide explains the synchronization protocol between a PC Host and a Meta Quest Client.
 
-## 🌐 Scene Architecture
+## Scene Architecture
 
 * **SampleScene**: The primary shared environment. The PC Host must start here.
 * **VRScene**: The initialization and waiting room. The Meta Quest starts here to establish the network handshake.
 
 ---
 
-## 🚀 Connection Protocol
+## Connection Protocol
 
 ### Step 1: Initializing the PC Host
 
@@ -25,9 +25,9 @@ This guide explains the synchronization protocol between a PC Host and a Meta Qu
 
 ---
 
-## 🎮 Controls & Interaction Matrix
+## Controls & Interaction Matrix
 
-### 💻 PC / Desktop Player
+### PC / Desktop Player
 
 | Action | Key / Input |
 | :--- | :--- |
@@ -35,7 +35,7 @@ This guide explains the synchronization protocol between a PC Host and a Meta Qu
 | **Network Cursor** | Hold `Option` (or `Alt`) + Mouse Movement |
 | **Spawn Networked Cube** | Press `P` |
 
-### 🥽 VR / Meta Quest Player
+### VR / Meta Quest Player
 
 * **Interaction**: Standard Trigger and Grip buttons for object manipulation.
 * **Synchronization**: Real-time tracking of head (HMD) and hand controllers is visible to the PC player.
